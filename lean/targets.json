@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-013704-86AD-PentagonOrderScoreBoundForArbitraryRankProjectors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does the following inequality hold for every positive dimension and every pentagon of projections satisfying the assumptions?\n$$\n\\lambda_{\\max}\\!\\left(\\sum_{i=1}^5 P_i\\right)-2\n\\ \\le\\\n\\max_{1\\le i\\le 5} T(P_i,P_{i+2})\\,T(P_{i+1},P_{i+3}).\n$$\nHere $\\lambda_{\\max}$ is the largest eigenvalue of the Hermitian sum. For each $i$, the product uses the two crossing chords from $i$ to $i+2$ and from $i+1$ to $i+3$.",
+          "title": "Arbitrary-rank KCBS pentagon bound for measurement-order scores",
+          "value": "The bound would control the largest KCBS contextuality violation by the largest product of total-variation order scores on two crossing chords, in every finite dimension and for arbitrary projection ranks."
+        },
+        "zh": {
+          "statement": "对每个正维数和每组满足假设的五边形投影，下列不等式是否成立？\n$$\n\\lambda_{\\max}\\!\\left(\\sum_{i=1}^5 P_i\\right)-2\n\\ \\le\\\n\\max_{1\\le i\\le 5} T(P_i,P_{i+2})\\,T(P_{i+1},P_{i+3}).\n$$\n这里 $\\lambda_{\\max}$ 表示自伴投影和的最大特征值。对每个 $i$，乘积取从 $i$ 到 $i+2$ 和从 $i+1$ 到 $i+3$ 的两条相交弦上的评分。",
+          "title": "任意秩 KCBS 五边形的测量顺序评分界",
+          "value": "若猜想成立，则在任意有限维数及任意投影秩下，KCBS 语境性不等式的最大违背量可由两条相交弦上的总变差顺序评分乘积的最大值控制。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Shengjun Wu"
+        ],
+        "locator": "Section Six, subsection B, Conjecture Two, printed page fourteen. Section Eight confirms the open status on printed page fifteen.",
+        "path": "README.md",
+        "prior_credit": "Shengjun Wu proposed the arbitrary-rank bound. His Theorem Ten proves the bound for rank-one projections on a three-dimensional complex Hilbert space. The paragraph following Conjecture Two extends that case to direct sums of such pentagons. Proposition Three, part B, gives a necessary condition for positive violation.\n\nShengjun Wu 提出任意秩情形的界。他在定理十中证明了三维复希尔伯特空间上的秩一情形，并在猜想二后一段说明该结论也适用于这类五边形的直和。命题三的 B 部分给出了正违背的必要条件。",
+        "revision": "7c0eb1c03ed6db81d445798a45927fd5a0b818d4",
+        "sha256": "b60be2147322cf7dad36f62ce788cddcf38a87fc7226e6a437500804522cfdbe"
+      },
+      "state": "preparing",
+      "target_digest": "92e9da90818e85453ed1936420a668d3c29cc9436e2b3362457a02eb3863d5f5"
+    }
+  }
 }
