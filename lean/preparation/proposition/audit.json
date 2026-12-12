@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one is included. Rank zero and full rank satisfy the projection equations and may occur when the adjacency conditions hold.",
+      "clause": "projectors-and-dimension",
+      "conclusion": "The quantified family is the domain of the inequality extending Wu’s three-dimensional bound to arbitrary finite dimensions and projection ranks.",
+      "definitions": "A matrix represents an orthogonal projection exactly when it is Hermitian and idempotent. Lean imposes these two equations separately on every vertex.",
+      "dependencies": "The target uses Mathlib complex matrices, conjugate transpose and matrix multiplication. The definition requires zero external proof declarations.",
+      "hypotheses": "The dimension is positive and the matrices act on a finite-dimensional complex coordinate space. Every rank allowed by these equations is admitted.",
+      "nonvacuity": "The all-zero family meets the projection and adjacency assumptions in every positive dimension. Rank-one pentagons in dimension three also lie in the domain.",
+      "quantifiers": "The target ranges over each positive natural dimension and each ordered family of five matrices of that dimension.",
+      "scope_and_credit": "Shengjun Wu states the arbitrary-rank and every-dimension extension in the introduction and as Conjecture Two in Section Six, subsection B.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The condition includes the wrap from the fifth vertex to the first. Zero projections and repeated projections at nonadjacent vertices are allowed.",
+      "clause": "orthogonal-neighbors",
+      "conclusion": "Only families with orthogonal neighboring ranges are in the conjecture’s domain. The diagonals supply the order scores on the right-hand side.",
+      "definitions": "Addition in the five-element index type is modulo five. Taking adjoints of the zero product gives the reverse zero product for these Hermitian projections.",
+      "dependencies": "Conjugate transpose and cyclic index arithmetic suffice to identify the edge condition. The eventual bound is a separate proof obligation.",
+      "hypotheses": "The assumed equation is zero product of adjacent projections. The remaining pairs of distinct vertices are the five diagonals of the pentagon.",
+      "nonvacuity": "Orthogonality is consistent with the Hermitian idempotence hypotheses, for instance for the all-zero family or a rank-one qutrit pentagon.",
+      "quantifiers": "For each of the five cyclic vertex indices, the adjacent product with the next vertex must vanish.",
+      "scope_and_credit": "Conjecture Two states the zero-product condition. Wu identifies commuting neighbors without orthogonality and longer odd cycles as separate open cases.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Singular density matrices and rank-one pure states satisfy the definition whenever their trace is one. The zero-dimensional space is excluded.",
+      "clause": "density-states",
+      "conclusion": "The feasible states for the order records and the spectral objective are precisely the finite-dimensional density matrices used in the paper.",
+      "definitions": "The density predicate conjoins Hermiticity, complex trace equal to one and nonnegativity of the real quadratic form. Hermiticity makes the quadratic form real.",
+      "dependencies": "The equivalence with positive semidefiniteness is the usual Hermitian quadratic-form criterion. The target spells out that criterion using complex matrix operations.",
+      "hypotheses": "The matrix acts on the same finite complex space as the projections. The trace and positive semidefiniteness conditions normalize it as an input state.",
+      "nonvacuity": "A coordinate rank-one projector supplies a density matrix in each positive dimension. The normalized identity supplies another state.",
+      "quantifiers": "For each dimension, the state-maximization ranges over all matrices satisfying the density predicate. The quadratic-form condition tests every complex vector.",
+      "scope_and_credit": "The state domain follows the input convention in Section Two, subsection A, and Definition One. The same domain serves each separate maximization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Deterministic outcomes from a zero or identity effect remain in the four-outcome set, where their corresponding probabilities can vanish.",
+      "clause": "luders-records",
+      "conclusion": "The absolute difference compares the same outcome of the projection named first in the pair and the same outcome of the projection named second in the pair, regardless of measurement schedule.",
+      "definitions": "True selects the projection and false its identity complement. For the forward and reverse records the triple products are respectively projection, other projection, projection with the outer measurement exchanged.",
+      "dependencies": "The source uses sequential effects in the Heisenberg picture. Specializing the Lüders square roots to projections yields the Lean triple products.",
+      "hypotheses": "The effects are projections, including the complementary effects. Their positive square roots are themselves and the trace of each state-effect product is real.",
+      "nonvacuity": "The two complementary projections of each measurement add to the identity, so each schedule gives a normalized probability record on the four label pairs.",
+      "quantifiers": "Every input state and every pair of binary outcome labels supplies two record entries. Each pair of entries shares the input and the labels.",
+      "scope_and_credit": "The two records come from Section Two, subsection A, after Equation One. The binary measurement convention is stated again in Section Six, subsection B.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Commuting pairs can have score zero. Density matrices on the boundary of the state set can also realize the maximum.",
+      "clause": "optimized-total-variation",
+      "conclusion": "For a given chord, attainability and the universal upper bound identify its score with the maximum of the total-variation distance in Definition One.",
+      "definitions": "The distance is half the sum over the four outcome pairs of the absolute differences between the aligned forward and reverse probabilities.",
+      "dependencies": "The target expresses actual maxima using a witness and an upper-bound clause. The existence of these witnesses is part of proving the target in Lean.",
+      "hypotheses": "Each score uses the pair of projections two cyclic steps apart and the density-state set of that dimension.",
+      "nonvacuity": "The density-state set is nonempty and compact in positive finite dimension. Trace polynomials and absolute values give a continuous distance on that set.",
+      "quantifiers": "For every cyclic chord, its score has a maximizing state and bounds the record distance for all states. The maximizing state may depend on the chord.",
+      "scope_and_credit": "Wu’s Definition One supplies the total-variation score. The binary commutator formula from Theorem One gives background for the same pair score.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A top eigenvalue of any multiplicity is represented by a pure state on a corresponding unit eigenvector. The formula retains negative values after subtracting two.",
+      "clause": "maximum-eigenvalue",
+      "conclusion": "The spectral quantity has the value used by Wu. The final inequality subtracts the contextuality threshold of two from it.",
+      "definitions": "The sum of the five Hermitian projections is Hermitian. Its maximum trace expectation on density matrices equals its largest eigenvalue by the spectral theorem.",
+      "dependencies": "This correspondence uses the finite-dimensional variational characterization of the top eigenvalue. The target encodes that value through its variational meaning.",
+      "hypotheses": "All five summands act on the same positive finite-dimensional space. The trace expectation takes the real part of a real-valued trace.",
+      "nonvacuity": "The Hermitian sum in positive dimension has a unit eigenvector for its top eigenvalue. Its rank-one state gives an attaining input.",
+      "quantifiers": "For each given pentagon, some density state attains the spectral value and every density state has trace expectation at most that value.",
+      "scope_and_credit": "Wu defines the largest violation before Theorem Ten and uses the same spectral expression in the displayed claim of Conjecture Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Modulo-five wrap preserves both chord endpoints for every starting vertex. Zero scores and ties among products are included.",
+      "clause": "crossing-chord-bound",
+      "conclusion": "The largest eigenvalue of the projection sum minus two is at most the greatest of the five crossing-chord products. The comparison is non-strict.",
+      "definitions": "Chord indexed by a vertex joins it to the vertex two steps away. The chord indexed by the next vertex crosses it, giving exactly the two factors displayed by Wu.",
+      "dependencies": "The conclusion uses the previously specified spectral maximum and individual chord scores with the finite maximum of products.",
+      "hypotheses": "The edge zero-products constrain the family. Each factor is already optimized over its own input states by the corresponding chord-score clause.",
+      "nonvacuity": "The five possible cyclic indices form a finite nonempty set, so their real products have an attaining maximum after the scores are specified.",
+      "quantifiers": "The comparison holds for every positive dimension and admissible pentagon. The maximum product is attained at one of the five cyclic starting vertices and bounds the product at every vertex.",
+      "scope_and_credit": "Conjecture Two of Wu’s paper asks for this general bound. Theorem Ten and its direct sums give partial coverage, and Appendix E proves the qutrit case.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1232090846dfb70fb8c65def912f44a67435f60a70868515ea0acb42482576be",
+  "repository": "lean4human/L4H-20261212-013704-86AD-PentagonOrderScoreBoundForArbitraryRankProjectors",
+  "reviewer_operation": "site-review-0-JHjPtw29B23GKvm2FbmFoAUquoilaurGgY7-VUEfc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original numbered conjecture, its reference to Equation Twenty-Seven, the chord convention and the preceding binary measurement setup fix the scope and threshold. Section Two supplies the Lüders records and the optimized total-variation score. Every quantifier, edge condition, record label, state maximum and crossing-product factor is represented in the frozen manuscript and Lean target. Theorem Ten and Appendix E concern the three-dimensional rank-one case, and the direct-sum paragraph supplies partial coverage. Section Eight lists the full arbitrary-rank conjecture and adjacent open questions separately.",
+  "source_digest": "b60be2147322cf7dad36f62ce788cddcf38a87fc7226e6a437500804522cfdbe",
+  "target_id": "proposition"
+}

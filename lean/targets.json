@@ -24,6 +24,30 @@
           "value": "若猜想成立，则在任意有限维数及任意投影秩下，KCBS 语境性不等式的最大违背量可由两条相交弦上的总变差顺序评分乘积的最大值控制。"
         }
       },
+      "review": {
+        "boundary_cases": "The dimension may be one and projection ranks may be zero or full where compatible with the edge assumptions. A density state may be singular. Both the state maxima and the finite product maximum allow ties.",
+        "correspondence": {
+          "conclusion": "The largest eigenvalue of the five-projector sum minus two is bounded above by the largest product of total-variation order scores on two crossing chords.",
+          "correspondence": "Lean takes cyclic indices in the five-element type. For each pair, the absolute record differences are summed over two binary labels and divided by two. Each maximum is specified by attainment and a universal upper bound.",
+          "definitions": "Definition One and the preceding two Lüders records on printed page three set the score used on each binary projector chord. The conjecture uses the spectral contextuality violation defined on printed page fourteen.",
+          "hypotheses": "Five Hermitian idempotents act on a common positive-dimensional finite complex space. Adjacent products vanish, with cyclic vertex indexing.",
+          "reviewer": "site-review-0-JHjPtw29B23GKvm2FbmFoAUquoilaurGgY7-VUEfc",
+          "scope": "The target is Wu’s full Conjecture Two. The commuting-neighbor case without orthogonality, longer odd cycles and the qubit Jensen–Shannon monotonicity question have their own source locations.",
+          "source_statement": "Conjecture Two on printed page fourteen extends Equation Twenty-Seven to arbitrary-rank projections in every positive finite complex dimension. The discussion on printed page fifteen identifies it as open."
+        },
+        "dependencies": "The Lean target imports Mathlib and defines the relevant notions locally. Source correspondence uses the Lüders rule for projections and the finite-dimensional variational formula for the top eigenvalue.",
+        "domains": "The dimension is a positive integer. The five projections are complex square matrices of that dimension, observable labels are binary and state scores are real. Density matrices are Hermitian, positive semidefinite and have trace one.",
+        "evidence": {
+          "audit_sha256": "ad0f8003e91ce83b29c07c6b63f95c5e828c5770ae1de57577503f51f9902faf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1232090846dfb70fb8c65def912f44a67435f60a70868515ea0acb42482576be"
+        },
+        "nonvacuity": "In every positive dimension there are admissible projection families and input states. Compactness ensures that continuous state objectives attain their maxima, and the five crossing products admit a finite maximum.",
+        "preparer": "site-publication-7c0eb1c03ed6db81d445798a45927fd5a0b818d4",
+        "reviewer": "site-review-0-JHjPtw29B23GKvm2FbmFoAUquoilaurGgY7-VUEfc",
+        "source_sha256": "b60be2147322cf7dad36f62ce788cddcf38a87fc7226e6a437500804522cfdbe",
+        "target_digest": "92e9da90818e85453ed1936420a668d3c29cc9436e2b3362457a02eb3863d5f5"
+      },
       "source": {
         "authors": [
           "Shengjun Wu"
@@ -34,7 +58,7 @@
         "revision": "7c0eb1c03ed6db81d445798a45927fd5a0b818d4",
         "sha256": "b60be2147322cf7dad36f62ce788cddcf38a87fc7226e6a437500804522cfdbe"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "92e9da90818e85453ed1936420a668d3c29cc9436e2b3362457a02eb3863d5f5"
     }
   }
